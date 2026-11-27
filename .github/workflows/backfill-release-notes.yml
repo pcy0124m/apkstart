@@ -19,6 +19,8 @@ permissions:
 jobs:
   backfill:
     name: 回填各版本 Release 说明
+    # 仅上游运行：fork 里这些说明文件是继承来的，跑一遍会在空仓库里凭空创建 24 个 release。
+    if: ${{ github.repository == 'RoutineMiku/apkstart' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

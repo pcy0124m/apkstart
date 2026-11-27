@@ -19,8 +19,11 @@ const http = require('http');
 const { URL } = require('url');
 const { cmpVer } = require('./version');
 
-const OWNER_GH = 'RoutineMiku';
-const OWNER_GITEE = 'daily-miku';
+// Fork 发布源：更新检查与资产下载都指向本仓库（pcy0124m/apkstart）。
+// 原上游为 RoutineMiku/apkstart、Gitee 镜像 daily-miku/apkstart；
+// 若本 fork 未建 Gitee 镜像，Gitee 源会自然失败并被 Sources 的熔断逻辑跳过。
+const OWNER_GH = 'pcy0124m';
+const OWNER_GITEE = 'pcy0124m';
 const REPO = 'apkstart';
 
 const SOURCES = {

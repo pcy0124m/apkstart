@@ -23,7 +23,8 @@ const { cmpVer } = require('./version');
 const { Sources } = require('./sources');
 const inc = require('./incremental');
 
-const OWNER = 'RoutineMiku';
+// Fork 自身发布：检查更新只读本仓库的 Releases，不再跟随上游 RoutineMiku。
+const OWNER = 'pcy0124m';
 const REPO = 'apkstart';
 
 /** PowerShell 单引号字符串：内部的 ' 要写成 '' */
